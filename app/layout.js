@@ -1,8 +1,8 @@
 import '../globals.css';
 
 export const metadata = {
-  title: 'بطاقة ساني',
-  description: 'متجر ساني كارد الرقمي',
+  title: 'SANY CARD | متجرك الرقمي',
+  description: 'متجر ساني كارد للبطاقات والألعاب والتطبيقات والاشتراكات الرقمية',
 };
 
 export default function RootLayout({ children }) {
